@@ -1,2 +1,3 @@
 # Python Commit Practice
 This is a simple project with 10 commits for GitHub practice.
+# Commit 2
