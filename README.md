@@ -5,3 +5,4 @@ This is a simple project with 10 commits for GitHub practice.
 # Commit 4
 # Commit 5
 # Commit 6
+# Commit 7
